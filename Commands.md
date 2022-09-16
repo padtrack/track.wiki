@@ -10,6 +10,8 @@ If you think you have found an error in any of the commands, please open an Issu
 
 Shows the user an ephemeral message with the invite url for the bot.
 
+The bot can also be invited by opening its profile.
+
 `/profile [user]`
 
 Shows the profile of the given user.
@@ -24,6 +26,8 @@ Set a user's preferred language.
 `/setserverregion <region>`
 
 Set a server's default region. Requires the `manage_server` permission.
+
+This is mostly useful for clan servers where the inferred region is incorrect. For more information about inferred regions, see [Regions](https://github.com/padtrack/track/wiki/Regions).
 
 ---
 
@@ -80,6 +84,8 @@ Shows basic ship information about a ship. Mostly useful for checking `guess` re
 `/link`
 
 Opens a prompt for linking Discord accounts to WG accounts.
+
+For more information about this process, see [Links](https://github.com/padtrack/track/wiki/Links).
 
 `/render <replay> [fps] [quality] [logs] [anon] [chat] [team_tracers]`
 
