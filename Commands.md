@@ -1,5 +1,3 @@
-# Commands
-
 All commands, except for the ones in `general`, can be disabled by server users with the `manage_server` permission.
 
 If you think you have found an error in any of the commands, please open an Issue.
