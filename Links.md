@@ -1,7 +1,3 @@
-# Links
-
----
-
 ### Why not use OAuth 2.0 (e.g. Bismarck)?
 
 In short, because running a web server for OAuth 2.0 is overkill. In the past, this bot did use this type of authentication. Here's a list of reasons why it now uses Access Codes:
