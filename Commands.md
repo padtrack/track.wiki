@@ -18,7 +18,7 @@ The bot can also be invited by opening its profile.
 
 `/profile [user]`
 
-Shows the profile of the given user.
+Shows the profile of the given user ephemerally.
 If a user is not provided, shows the profile of the invoker.
 
 This is just `guess` count and record for now.
@@ -32,6 +32,10 @@ Set a user's preferred language.
 Set a server's default region. This is mostly useful for clan servers where the inferred region is incorrect. For more information about inferred regions, see [Regions](https://github.com/padtrack/track/wiki/Regions).
 
 Requires the `manage_server` permission.
+
+`/status`
+
+Shows the user an ephemeral message with session and usage data for the bot.
 
 `/toggle <command_or_category> [channel]`
 
