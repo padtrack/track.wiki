@@ -49,7 +49,7 @@ Requires the `manage_server` permission.
 
 `/build <ship>`
 
-Shows applicable builds from https://wo.ws/builds given a ship. If you would like to contribute a build, please contact `@Yurra#3315`, the creator of the document.
+Shows applicable builds from https://wo.ws/builds given a ship. If you would like to contribute a build, please contact `@yurra`, the creator of the document.
 
 `/clan [region] <clan>`
 
